@@ -1,14 +1,14 @@
 Package: luci-app-steer
-Version: 1.0.0-122
+Version: 1.0.0-123
 Depends: libc, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, rpcd, rpcd-mod-ucode, luci-base
 Conflicts: pbr
 Section: luci
 Architecture: all
-Installed-Size: 1630799
-Steer-News: Steer can update itself: a line on the page says when a new version is there | Name lookups of a program with a route tag can go through that route (needs AppTrace Play 1.4.0) | The package is about 12% smaller
-Filename: luci-app-steer_1.0.0-122_all.ipk
-Size: 562733
-SHA256sum: d919a69b8de2c860c25b1b5aca906742c00adbb2b3d863b5eaa71c73da61bc9a
+Installed-Size: 1630848
+Steer-News: No more "Command failed: ... steer-names (Not found)" message during an upgrade; nothing was wrong, it only looked like it
+Filename: luci-app-steer_1.0.0-123_all.ipk
+Size: 562757
+SHA256sum: ff6438ede8c18faa224b9b5bfca8ad38812dedec39d23596457843e0c81f65cc
 Description: Traffic Steering - send chosen domains, IPs, devices and ports through
  WireGuard or OpenVPN tunnels or a second WAN, with a kill-switch per tunnel,
  health checks and a LuCI page (Services > Traffic Steering). For domain rules
