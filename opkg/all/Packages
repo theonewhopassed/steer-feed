@@ -1,14 +1,14 @@
 Package: luci-app-steer
-Version: 1.0.0-124
+Version: 1.0.0-125
 Depends: libc, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, rpcd, rpcd-mod-ucode, luci-base
 Conflicts: pbr
 Section: luci
 Architecture: all
-Installed-Size: 1632733
-Steer-News: Kill switches and rules stay on when the firewall is loaded again, for example when a line comes up | Kill switches and rules stay on while Steer is updated (from this version on; this one update still switches them off for a moment)
-Filename: luci-app-steer_1.0.0-124_all.ipk
-Size: 563814
-SHA256sum: 935fef6e5f9f02838b2d80bbbfbfc28c62aab600d8d198349a81dc5287779ac2
+Installed-Size: 1651640
+Steer-News: A tunnel that gets no answer although its line works is connected again by itself, and then tried over its backup lines | The times for that can be changed: the button "Reconnect dead tunnels..." above the routes
+Filename: luci-app-steer_1.0.0-125_all.ipk
+Size: 569497
+SHA256sum: 77463bfc0e6d8fd92fd47521896ead522f91267c83cf05a88dfd19219e96c9ed
 Description: Traffic Steering - send chosen domains, IPs, devices and ports through
  WireGuard or OpenVPN tunnels or a second WAN, with a kill-switch per tunnel,
  health checks and a LuCI page (Services > Traffic Steering). For domain rules
