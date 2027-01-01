@@ -1,14 +1,14 @@
 Package: luci-app-steer
-Version: 1.0.0-126
+Version: 1.0.0-130
 Depends: libc, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, rpcd, rpcd-mod-ucode, luci-base
 Conflicts: pbr
 Section: luci
 Architecture: all
-Installed-Size: 1652569
-Steer-News: "Update now" looks for the newest version first; until now it could fail until "Check now" was pressed | A tunnel that gets no answer although its line works is connected again by itself, and then tried over its backup lines | The times for that can be changed: the button "Reconnect dead tunnels..." above the routes
-Filename: luci-app-steer_1.0.0-126_all.ipk
-Size: 569846
-SHA256sum: 5ea31251a3ee7abbc61b46c68474d6905e428d4deb8f3190db9415503ee89e6d
+Installed-Size: 1736465
+Steer-News: A WAN or tunnel you delete is now also taken out of the wansmooth connections that used it as a line | New button "Restart DHCP" next to "Restart DNS": restarts the server that gives your devices their addresses | New button "Renew DHCP" in the Options of each WAN that gets its address by DHCP: asks the modem or provider again | The page needs much less processor time while it is open, above all with many rules and connections | A WAN that waits for an address (DHCP) says so, instead of asking for a repair | Also in this version: the tab "USB", with phones and USB network adapters as WANs
+Filename: luci-app-steer_1.0.0-130_all.ipk
+Size: 595763
+SHA256sum: 86c06199b8762485608e907daededacc40f8be06fd62e67b018aca88e002293f
 Description: Traffic Steering - send chosen domains, IPs, devices and ports through
  WireGuard or OpenVPN tunnels or a second WAN, with a kill-switch per tunnel,
  health checks and a LuCI page (Services > Traffic Steering). For domain rules
